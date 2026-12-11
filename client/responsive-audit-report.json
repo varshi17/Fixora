@@ -1,0 +1,274 @@
+{
+  "testedAt": "2026-11-12T09:28:28.501Z",
+  "portals": {
+    "Authentication": {
+      "mobile": "Tested",
+      "tablet": "Tested",
+      "desktop": "Tested",
+      "overflowCheck": "Pass",
+      "totalRoutes": 5,
+      "results": [
+        {
+          "route": "/login",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/register",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/login",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/login",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/login",
+          "passed": true,
+          "failingViewports": []
+        }
+      ]
+    },
+    "Citizen": {
+      "mobile": "Tested",
+      "tablet": "Tested",
+      "desktop": "Tested",
+      "overflowCheck": "Pass",
+      "totalRoutes": 8,
+      "results": [
+        {
+          "route": "/citizen/dashboard",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/report",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/reports",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/nearby",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/map",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/notifications",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/rewards",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/citizen/profile",
+          "passed": true,
+          "failingViewports": []
+        }
+      ]
+    },
+    "Local Panchayat": {
+      "mobile": "Tested",
+      "tablet": "Tested",
+      "desktop": "Tested",
+      "overflowCheck": "Pass",
+      "totalRoutes": 14,
+      "results": [
+        {
+          "route": "/local/dashboard",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/complaints",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/priority-queue",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/assigned",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/workers",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/projects",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/departments",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/map",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/village",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/announcements",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/reports",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/notifications",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/profile",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/local/settings",
+          "passed": true,
+          "failingViewports": []
+        }
+      ]
+    },
+    "Super Admin": {
+      "mobile": "Tested",
+      "tablet": "Tested",
+      "desktop": "Tested",
+      "overflowCheck": "Pass",
+      "totalRoutes": 16,
+      "results": [
+        {
+          "route": "/admin/dashboard",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/users",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/citizens",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/officials",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/panchayats",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/departments",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/districts",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/wards",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/issues",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/ai-monitoring",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/categories",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/map",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/analytics",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/announcements",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/audit-logs",
+          "passed": true,
+          "failingViewports": []
+        },
+        {
+          "route": "/admin/settings",
+          "passed": true,
+          "failingViewports": []
+        }
+      ]
+    }
+  },
+  "allPassed": true,
+  "screenshots": [
+    "authentication__login_375.png",
+    "authentication__login_768.png",
+    "authentication__login_1366.png",
+    "citizen__citizen_dashboard_375.png",
+    "citizen__citizen_dashboard_768.png",
+    "citizen__citizen_dashboard_1366.png",
+    "citizen__citizen_report_375.png",
+    "citizen__citizen_report_768.png",
+    "citizen__citizen_report_1366.png",
+    "local_panchayat__local_dashboard_375.png",
+    "local_panchayat__local_dashboard_768.png",
+    "local_panchayat__local_dashboard_1366.png",
+    "super_admin__admin_dashboard_375.png",
+    "super_admin__admin_dashboard_768.png",
+    "super_admin__admin_dashboard_1366.png"
+  ]
+}
